@@ -43,7 +43,7 @@ public class InventoryService {
 
             if (itemLineValue.compareTo(DISCOUNT_THRESHOLD) > 0) {
                 discountForItem = itemLineValue.multiply(DISCOUNT_RATE);
-                totalDiscount = discountForItem;
+                totalDiscount = totalDiscount.add(discountForItem);
             }
 
             ProductValuationDto productDto = new ProductValuationDto();
